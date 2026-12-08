@@ -1,0 +1,13 @@
+{
+  "name": "js-tailwind-day03",
+  "version": "1.0.0",
+  "description": "Day 03 Tailwind CSS Task - Reusable UI Components and Hero Section",
+  "scripts": {
+    "dev": "tailwindcss -i ./src/input.css -o ./src/output.css --watch",
+    "build": "tailwindcss -i ./src/input.css -o ./src/output.css"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}

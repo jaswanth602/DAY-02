@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@layer components {
+  /* Buttons */
+  .btn-primary {
+    @apply inline-block bg-[#143d3e] text-white text-sm font-medium px-6 py-2.5 rounded-full hover:bg-[#0e2d2e] transition cursor-pointer;
+  }
+
+  .btn-secondary {
+    @apply inline-block bg-white text-gray-800 text-sm font-medium px-6 py-2.5 rounded-full border border-gray-200 hover:bg-gray-50 transition cursor-pointer;
+  }
+
+  /* Nav link */
+  .nav-link {
+    @apply text-sm text-gray-600 hover:text-[#143d3e] transition;
+  }
+
+  /* Icon badges */
+  .icon-circle {
+    @apply w-9 h-9 rounded-full flex items-center justify-center;
+  }
+
+  .icon-dark {
+    @apply bg-[#143d3e] text-white;
+  }
+
+  .icon-lime {
+    @apply bg-[#e2f8c0] text-[#143d3e];
+  }
+
+  .icon-outline {
+    @apply bg-white text-[#143d3e] border border-gray-400;
+  }
+
+  /* Cards */
+  .card {
+    @apply rounded-2xl p-6;
+  }
+
+  .card-dark {
+    @apply bg-[#143d3e] text-white;
+  }
+
+  .card-lime {
+    @apply bg-[#e2f8c0] text-gray-900;
+  }
+
+  .card-white {
+    @apply bg-white text-gray-900 border border-gray-100 shadow-sm;
+  }
+}
