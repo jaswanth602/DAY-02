@@ -1,0 +1,13 @@
+{
+  "name": "js-tailwind-day04",
+  "version": "1.0.0",
+  "description": "Day 04 Tailwind CSS Task - Responsive Navbar and Hero Section",
+  "scripts": {
+    "dev": "tailwindcss -i ./src/input.css -o ./src/output.css --watch",
+    "build": "tailwindcss -i ./src/input.css -o ./src/output.css"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}
