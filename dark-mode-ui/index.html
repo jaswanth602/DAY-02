@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JS Works - Dark Mode & Responsive UI</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class'
+    };
+  </script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css">
+</head>
+
+<body class="bg-[#f4f7f7] text-gray-900 dark:bg-gray-900 dark:text-white font-sans min-h-screen transition-colors duration-300">
+
+  <!-- Responsive Navbar -->
+  <nav>
+    <div class="max-w-6xl mx-auto px-4 md:px-8 lg:px-12 py-5 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2.5">
+        <img src="images/logo.jpg" alt="JS Works Logo" class="w-8 h-8 rounded-full object-cover">
+        <span class="text-lg md:text-xl font-bold text-gray-900 dark:text-white">JS Works</span>
+      </a>
+
+      <!-- Desktop Menu -->
+      <ul class="hidden md:flex items-center space-x-8">
+        <li><a href="#" class="text-sm font-medium text-gray-900 dark:text-white hover:text-[#143d3e] dark:hover:text-[#e2f8c0] transition">Home</a></li>
+        <li><a href="#" class="text-sm text-gray-600 dark:text-gray-300 hover:text-[#143d3e] dark:hover:text-[#e2f8c0] transition">Projects</a></li>
+        <li><a href="#" class="text-sm text-gray-600 dark:text-gray-300 hover:text-[#143d3e] dark:hover:text-[#e2f8c0] transition">Services</a></li>
+        <li><a href="#" class="text-sm text-gray-600 dark:text-gray-300 hover:text-[#143d3e] dark:hover:text-[#e2f8c0] transition">Contact</a></li>
+      </ul>
+
+      <!-- Right Buttons -->
+      <div class="flex items-center gap-3">
+        <button id="theme-btn" type="button" onclick="toggleDarkMode()"
+          class="w-9 h-9 rounded-full bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 text-gray-800 dark:text-amber-300 flex items-center justify-center hover:bg-gray-100 dark:hover:bg-gray-700 transition cursor-pointer">
+          <i id="theme-icon" class="ri-moon-line text-lg"></i>
+        </button>
+
+        <a href="#"
+          class="hidden md:inline-block bg-[#143d3e] dark:bg-[#e2f8c0] text-white dark:text-[#143d3e] text-sm font-medium px-6 py-2.5 rounded-full hover:bg-[#0e2d2e] dark:hover:bg-[#d2f2a2] transition">
+          Join Now
+        </a>
+
+        <!-- Mobile Menu Button -->
+        <button id="menu-btn" type="button"
+          class="block md:hidden text-2xl text-gray-800 dark:text-gray-200 px-2 py-1 rounded-md hover:bg-gray-200 dark:hover:bg-gray-800 cursor-pointer">
+          ☰
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden">
+      <ul class="flex flex-col items-center gap-5">
+        <li><a href="#" class="text-sm font-medium text-gray-900 dark:text-white">Home</a></li>
+        <li><a href="#" class="text-sm text-gray-600 dark:text-gray-300">Projects</a></li>
+        <li><a href="#" class="text-sm text-gray-600 dark:text-gray-300">Services</a></li>
+        <li><a href="#" class="text-sm text-gray-600 dark:text-gray-300">Contact</a></li>
+        <li>
+          <a href="#"
+            class="inline-block bg-[#143d3e] dark:bg-[#e2f8c0] text-white dark:text-[#143d3e] text-sm font-medium px-6 py-2.5 rounded-full">
+            Join Now
+          </a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="max-w-6xl mx-auto px-4 md:px-8 lg:px-12 pt-8 md:pt-12 pb-12 md:pb-16">
+
+    <div class="flex flex-col lg:flex-row items-center justify-between gap-6 md:gap-8 max-w-5xl mx-auto mb-10 md:mb-12">
+
+      <!-- Left Icons -->
+      <div class="flex lg:flex-col items-center gap-5">
+        <span class="w-9 h-9 rounded-full flex items-center justify-center bg-[#e2f8c0] text-[#143d3e]">
+          <i class="ri-settings-3-line text-base"></i>
+        </span>
+        <span class="w-9 h-9 rounded-full flex items-center justify-center bg-[#143d3e] dark:bg-[#1f5c5e] text-white lg:mr-10">
+          <i class="ri-cpu-line text-base"></i>
+        </span>
+        <span class="w-10 h-10 rounded-full flex items-center justify-center bg-white dark:bg-gray-800 text-[#143d3e] dark:text-[#e2f8c0] border border-gray-400 dark:border-gray-600">
+          <i class="ri-shield-check-line text-lg"></i>
+        </span>
+      </div>
+
+      <!-- Hero Content -->
+      <div class="text-center max-w-2xl">
+        <h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight text-gray-900 dark:text-white mb-4">
+          Smart Production Systems <br>
+          for <span class="text-[#143d3e] dark:text-[#e2f8c0]">Modern Factories</span>
+        </h1>
+
+        <p class="text-sm md:text-base text-gray-500 dark:text-gray-400 mb-7">
+          Simple tools and reliable automation to help your factory run faster every day.
+        </p>
+
+        <!-- Hero Buttons -->
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-3 mb-7">
+          <a href="#"
+            class="w-full sm:w-auto text-center bg-[#143d3e] dark:bg-[#e2f8c0] text-white dark:text-[#143d3e] text-sm font-medium px-6 py-2.5 rounded-full hover:bg-[#0e2d2e] dark:hover:bg-[#d2f2a2] transition">
+            Explore Now
+          </a>
+          <a href="#"
+            class="w-full sm:w-auto text-center bg-white dark:bg-gray-800 text-gray-800 dark:text-gray-100 text-sm font-medium px-6 py-2.5 rounded-full border border-gray-200 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-700 transition">
+            Book a Demo
+          </a>
+        </div>
+
+        <!-- Rating -->
+        <div class="flex flex-col items-center gap-1">
+          <div class="flex items-center gap-1 text-amber-400 text-sm">
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <span class="text-gray-800 dark:text-white font-semibold ml-1.5">4.9</span>
+          </div>
+          <p class="text-xs text-gray-500 dark:text-gray-400">
+            based on 120+ <span class="font-semibold text-gray-800 dark:text-white">reviews</span>
+          </p>
+        </div>
+      </div>
+
+      <!-- Right Icons -->
+      <div class="flex lg:flex-col items-center gap-5">
+        <span class="w-10 h-10 rounded-full flex items-center justify-center bg-white dark:bg-gray-800 text-[#143d3e] dark:text-[#e2f8c0] border border-gray-400 dark:border-gray-600 lg:ml-10">
+          <i class="ri-tools-line text-lg"></i>
+        </span>
+        <span class="w-9 h-9 rounded-full flex items-center justify-center bg-[#e2f8c0] text-[#143d3e]">
+          <i class="ri-line-chart-line text-base"></i>
+        </span>
+      </div>
+
+    </div>
+
+    <!-- Bottom Cards Section -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5 items-end">
+
+      <!-- Card 1: Image Card -->
+      <div class="h-72 rounded-2xl overflow-hidden shadow-sm">
+        <img src="images/pipes.jpg" alt="Industrial Factory Pipelines" class="w-full h-full object-cover">
+      </div>
+
+      <!-- Card 2: Clients Stat Card -->
+      <div class="rounded-2xl p-6 bg-[#143d3e] dark:bg-[#164748] text-white h-56 flex flex-col items-center justify-center text-center">
+        <h2 class="text-3xl font-bold mb-2">150+</h2>
+        <p class="text-xs text-gray-200 leading-relaxed max-w-[140px]">
+          Trusted Business Clients Worldwide
+        </p>
+      </div>
+
+      <!-- Card 3: Completed Work Card -->
+      <div class="rounded-2xl p-6 bg-white dark:bg-gray-800 text-gray-900 dark:text-white border border-gray-100 dark:border-gray-700 shadow-sm h-48 flex flex-col justify-between">
+        <div>
+          <div class="flex items-center gap-1.5 text-xs text-gray-600 dark:text-gray-400 mb-1">
+            <span>Active Orders</span>
+            <span class="font-medium text-gray-700 dark:text-[#e2f8c0]">12%</span>
+          </div>
+          <h2 class="text-3xl font-bold text-gray-900 dark:text-white">2480+</h2>
+        </div>
+      </div>
+
+      <!-- Card 4: Experience Stat Card -->
+      <div class="rounded-2xl p-6 bg-[#e2f8c0] text-gray-900 h-56 flex flex-col items-center justify-center text-center">
+        <h2 class="text-3xl font-bold mb-2">8+</h2>
+        <p class="text-xs text-gray-700 leading-relaxed max-w-[130px]">
+          Years of Industry Experience
+        </p>
+      </div>
+
+      <!-- Card 5: Efficiency Card -->
+      <div class="rounded-2xl p-6 bg-[#0d2c2d] dark:bg-[#0f3536] text-white h-72 flex flex-col text-center">
+        <i class="ri-flashlight-line text-2xl text-white mb-3"></i>
+        <p class="text-sm text-gray-200 leading-relaxed">
+          Faster Workflow and Higher Daily Output
+        </p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <script>
+    // Dark Mode Toggle
+    function toggleDarkMode() {
+      document.documentElement.classList.toggle("dark");
+      const themeIcon = document.getElementById("theme-icon");
+      themeIcon.className = document.documentElement.classList.contains("dark")
+        ? "ri-sun-line text-lg"
+        : "ri-moon-line text-lg";
+    }
+
+    // Mobile Navbar Toggle
+    const menuBtn = document.getElementById("menu-btn");
+    const mobileMenu = document.getElementById("mobile-menu");
+    let isOpen = false;
+
+    menuBtn.addEventListener("click", () => {
+      isOpen = !isOpen;
+      mobileMenu.className = isOpen
+        ? "block md:hidden bg-white dark:bg-gray-800 border-y border-gray-200 dark:border-gray-700 px-4 py-6"
+        : "hidden md:hidden";
+      menuBtn.textContent = isOpen ? "✕" : "☰";
+    });
+  </script>
+
+</body>
+
+</html>
