@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JS Tex</title>
+  <link rel="stylesheet" href="./src/output.css">
+</head>
+
+<body class="bg-gray-100 text-gray-800 font-sans">
+
+  <!-- Navbar -->
+  <nav class="bg-white shadow-sm">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex flex-col md:flex-row items-center justify-between gap-4">
+      <a href="#" class="flex items-center gap-2 text-2xl font-bold text-gray-900">
+        <img src="images/logo.jpg" alt="JS Tex Logo" class="w-10 h-10 object-contain">
+        <span>JS Tex</span>
+      </a>
+
+      <ul class="flex flex-wrap items-center gap-6 text-sm font-medium text-gray-700">
+        <li><a href="#" class="text-blue-800">Home</a></li>
+        <li><a href="#dresses" class="hover:text-blue-800">Dresses</a></li>
+        <li><a href="#about" class="hover:text-blue-800">About</a></li>
+        <li><a href="#footer" class="hover:text-blue-800">Contact</a></li>
+      </ul>
+
+      <a href="#dresses" class="bg-blue-800 text-white px-4 py-2 rounded-md text-sm hover:bg-blue-900">
+        Cart (0)
+      </a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="bg-white border-b border-gray-200">
+    <div class="max-w-6xl mx-auto px-6 py-12 grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+      <div>
+        <h1 class="text-4xl font-bold text-gray-900 mb-4">
+          Traditional &amp; Modern Dresses at JS Tex
+        </h1>
+        <p class="text-gray-600 mb-6">
+          Find silk sarees, casual wear, and stylish outfits for men and women at affordable prices.
+        </p>
+        <a href="#dresses"
+          class="inline-block bg-blue-800 text-white px-6 py-3 rounded-md text-sm font-medium hover:bg-blue-900">
+          Shop Now
+        </a>
+      </div>
+
+      <div>
+        <img src="images/saree.jpg" alt="JS Tex Silk Saree" class="w-full h-72 md:h-80 object-cover rounded-lg">
+      </div>
+    </div>
+  </section>
+
+  <!-- Product Cards Section -->
+  <section id="dresses" class="max-w-6xl mx-auto px-6 py-12">
+    <h2 class="text-2xl font-bold text-gray-900 mb-6">Our Dresses</h2>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
+
+      <!-- Card 1 -->
+      <div class="bg-white rounded-lg shadow-sm overflow-hidden">
+        <img src="images/tshirt.jpg" alt="Black Cotton T-Shirt" class="w-full h-56 object-cover">
+        <div class="p-4">
+          <h3 class="font-bold text-gray-900">T-Shirt</h3>
+          <p class="text-sm text-gray-600 mt-1 mb-3">Rs. 2,200</p>
+          <button type="button"
+            class="w-full bg-blue-800 text-white py-2 rounded text-sm hover:bg-blue-900 cursor-pointer">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-white rounded-lg shadow-sm overflow-hidden">
+        <img src="images/saree.jpg" alt="Maroon Silk Saree" class="w-full h-56 object-cover">
+        <div class="p-4">
+          <h3 class="font-bold text-gray-900">Silk Saree</h3>
+          <p class="text-sm text-gray-600 mt-1 mb-3">Rs. 8,500</p>
+          <button type="button"
+            class="w-full bg-blue-800 text-white py-2 rounded text-sm hover:bg-blue-900 cursor-pointer">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-white rounded-lg shadow-sm overflow-hidden">
+        <img src="images/shirt.jpg" alt="Men's Cotton Shirts" class="w-full h-56 object-cover">
+        <div class="p-4">
+          <h3 class="font-bold text-gray-900"> Shirt</h3>
+          <p class="text-sm text-gray-600 mt-1 mb-3">Rs. 3,400</p>
+          <button type="button"
+            class="w-full bg-blue-800 text-white py-2 rounded text-sm hover:bg-blue-900 cursor-pointer">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="bg-white rounded-lg shadow-sm overflow-hidden">
+        <img src="images/kurti.jpg" alt="Red Short Kurti" class="w-full h-56 object-cover">
+        <div class="p-4">
+          <h3 class="font-bold text-gray-900">Short Kurti</h3>
+          <p class="text-sm text-gray-600 mt-1 mb-3">Rs. 2,600</p>
+          <button type="button"
+            class="w-full bg-blue-800 text-white py-2 rounded text-sm hover:bg-blue-900 cursor-pointer">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="bg-white border-t border-gray-200">
+    <div class="max-w-6xl mx-auto px-6 py-12 text-center">
+      <h2 class="text-2xl font-bold text-gray-900 mb-3">About JS Tex</h2>
+      <p class="text-gray-600 max-w-2xl mx-auto text-sm leading-relaxed">
+        JS Tex is a family dress shop offering both traditional wear and western styles with good quality fabrics and
+        friendly prices.
+      </p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="footer" class="bg-gray-900 text-gray-300">
+    <div class="max-w-6xl mx-auto px-6 py-8 flex flex-col md:flex-row items-center justify-between gap-4 text-sm">
+      <div class="flex items-center gap-3">
+        <img src="images/logo.jpg" alt="JS Tex Logo" class="w-9 h-9 object-contain bg-white rounded p-1">
+        <div>
+          <p class="font-bold text-white text-lg">JS Tex</p>
+          <p class="text-gray-400 text-xs">Market Road, Akkaraipattu | +94 76 643 3754</p>
+        </div>
+      </div>
+
+      <div class="flex gap-5 text-xs">
+        <a href="#" class="hover:text-white">Home</a>
+        <a href="#dresses" class="hover:text-white">Dresses</a>
+        <a href="#about" class="hover:text-white">About</a>
+      </div>
+
+      <p class="text-xs text-gray-400">&copy; 2026 JS Tex</p>
+    </div>
+  </footer>
+
+</body>
+
+</html>
